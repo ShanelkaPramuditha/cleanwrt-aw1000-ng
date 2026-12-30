@@ -5,7 +5,9 @@ description: "What is new in each CleanWRT release for the Arcadyan AW1000."
 
 # Changelog
 
-## 25.12.5-R2.2-SP2 (this fork, not yet released)
+## 25.12.5-R2.2-SP3 (this fork, not yet released)
+
+## 25.12.5-R2.2-SP2
 
 - **The Dashboard can name more devices.** Many phones, printers and smart devices send no name
   when they ask for an address, so they showed as *Unknown device*. The router now also learns

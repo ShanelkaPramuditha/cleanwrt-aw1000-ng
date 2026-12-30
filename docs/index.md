@@ -109,8 +109,8 @@ router supported?" to a flashed, working router, and tell you how to get out if 
 
 ## Status
 
-This fork's current version is `25.12.5-R2.2-SP1`: upstream's `25.12.5-R2.2` (the second stable release
-of the OpenWrt 25.12.5 base) plus this fork's changes, marked by the `-SP1` suffix. The image is built on GitHub
+This fork's current version is `25.12.5-R2.2-SP2`: upstream's `25.12.5-R2.2` (the second stable release
+of the OpenWrt 25.12.5 base) plus this fork's changes, marked by the `-SP2` suffix. The image is built on GitHub
 Actions from the sources pinned in the repository. Read the [known limits](faq.md#known-limits)
 before relying on it for anything important.
 

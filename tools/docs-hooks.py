@@ -159,7 +159,7 @@ def on_post_page(output, page, config, **kwargs):
             "alternateName": ["CleanWRT for the Arcadyan AW1000", "AWvoice"],
             "applicationCategory": "OperatingSystem",
             "operatingSystem": "OpenWrt 25.12 on the Arcadyan AW1000 (qualcommax/ipq807x)",
-            "softwareVersion": "25.12.5-R2.2-SP1",
+            "softwareVersion": "25.12.5-R2.2-SP2",
             "description": desc,
             "url": base,
             "image": image,

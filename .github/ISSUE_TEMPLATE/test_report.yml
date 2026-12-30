@@ -11,7 +11,7 @@ body:
     id: version
     attributes:
       label: CleanWRT version
-      placeholder: CleanWRT 25.12.5-R2.2-SP1
+      placeholder: CleanWRT 25.12.5-R2.2-SP2
     validations:
       required: true
   - type: input
